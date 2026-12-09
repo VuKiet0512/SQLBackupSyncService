@@ -1,0 +1,7 @@
+D:\Project\SQLBackupSyncService\SQLBackupSyncService\bin\Release\SQLBackupSyncService.exe.config
+D:\Project\SQLBackupSyncService\SQLBackupSyncService\bin\Release\SQLBackupSyncService.exe
+D:\Project\SQLBackupSyncService\SQLBackupSyncService\bin\Release\SQLBackupSyncService.pdb
+D:\Project\SQLBackupSyncService\SQLBackupSyncService\obj\Release\SQLBackupSyncService.csproj.AssemblyReference.cache
+D:\Project\SQLBackupSyncService\SQLBackupSyncService\obj\Release\SQLBackupSyncService.csproj.CoreCompileInputs.cache
+D:\Project\SQLBackupSyncService\SQLBackupSyncService\obj\Release\SQLBackupSyncService.exe
+D:\Project\SQLBackupSyncService\SQLBackupSyncService\obj\Release\SQLBackupSyncService.pdb

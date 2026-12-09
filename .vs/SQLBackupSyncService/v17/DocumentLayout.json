@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\SQLBackupSyncService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|d:\\project\\sqlbackupsyncservice\\sqlbackupsyncservice\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|solutionrelative:sqlbackupsyncservice\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|d:\\project\\sqlbackupsyncservice\\sqlbackupsyncservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|solutionrelative:sqlbackupsyncservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|d:\\project\\sqlbackupsyncservice\\sqlbackupsyncservice\\backupsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|solutionrelative:sqlbackupsyncservice\\backupsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SQLBackupSyncService||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|d:\\project\\sqlbackupsyncservice\\sqlbackupsyncservice\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|solutionrelative:sqlbackupsyncservice\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|d:\\project\\sqlbackupsyncservice\\sqlbackupsyncservice\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|solutionrelative:sqlbackupsyncservice\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAC2934-A292-40F6-8440-9A7BC45BCCF5}|SQLBackupSyncService\\SQLBackupSyncService.csproj|d:\\project\\sqlbackupsyncservice\\sqlbackupsyncservice\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SQLBackupSyncService",
+              "DocumentMoniker": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\SQLBackupSyncService.csproj",
+              "RelativeDocumentMoniker": "SQLBackupSyncService\\SQLBackupSyncService.csproj",
+              "ToolTip": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\SQLBackupSyncService.csproj",
+              "RelativeToolTip": "SQLBackupSyncService\\SQLBackupSyncService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-09T01:49:10.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Service1.cs",
+              "DocumentMoniker": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\Service1.cs",
+              "RelativeDocumentMoniker": "SQLBackupSyncService\\Service1.cs",
+              "ToolTip": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\Service1.cs",
+              "RelativeToolTip": "SQLBackupSyncService\\Service1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:58:42.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BackupSyncService.cs",
+              "DocumentMoniker": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\BackupSyncService.cs",
+              "RelativeDocumentMoniker": "SQLBackupSyncService\\BackupSyncService.cs",
+              "ToolTip": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\BackupSyncService.cs",
+              "RelativeToolTip": "SQLBackupSyncService\\BackupSyncService.cs",
+              "ViewState": "AgIAALEBAAAAAAAAAAAAAMwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:57:04.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\App.config",
+              "RelativeDocumentMoniker": "SQLBackupSyncService\\App.config",
+              "ToolTip": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\App.config",
+              "RelativeToolTip": "SQLBackupSyncService\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-09T00:56:32.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\Program.cs",
+              "RelativeDocumentMoniker": "SQLBackupSyncService\\Program.cs",
+              "ToolTip": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\Program.cs",
+              "RelativeToolTip": "SQLBackupSyncService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:55:48.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Service1.cs [Design]",
+              "DocumentMoniker": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\Service1.cs",
+              "RelativeDocumentMoniker": "SQLBackupSyncService\\Service1.cs",
+              "ToolTip": "D:\\Project\\SQLBackupSyncService\\SQLBackupSyncService\\Service1.cs [Design]",
+              "RelativeToolTip": "SQLBackupSyncService\\Service1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:55:42.332Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
